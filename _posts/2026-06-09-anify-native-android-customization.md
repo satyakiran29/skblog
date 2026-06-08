@@ -20,8 +20,10 @@ In this post, I will walk you through the core features of **Anify**, the motiva
 
 **Anify** is a native Android application designed to make customization effortless. Instead of forcing users to configure engines and import widget packs, Anify offers a curated, ready-to-use library of widgets, wallpapers, and ringtones directly inside a single, fast application.
 
-It is available on the Google Play Store:
-👉 **[Download Anify on Google Play](https://play.google.com/store/apps/details?id=com.skdev.anify)**
+You can visit the official website or download it from the Play Store:
+👉 **Website:** [anify.psatyakiran.in](https://anify.psatyakiran.in/)
+👉 **Google Play Store:** [Download Anify on Google Play](https://play.google.com/store/apps/details?id=com.skdev.anify)
+
 
 ---
 
@@ -67,4 +69,4 @@ Anify is constantly evolving! Here is what I am planning to add in future update
 
 If you want to support independent app development or just want to refresh your Android setup, download the app and let me know your thoughts!
 
-🔗 **[Get Anify on the Google Play Store](https://play.google.com/store/apps/details?id=com.skdev.anify)**
+🔗 **[Visit the Official Website](https://anify.psatyakiran.in/)** or **[Get Anify on the Google Play Store](https://play.google.com/store/apps/details?id=com.skdev.anify)**
