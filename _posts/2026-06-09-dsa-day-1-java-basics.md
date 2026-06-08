@@ -3,6 +3,7 @@ title: "DSA Day 1: Getting Started and Learning the Basics of Java"
 date: 2026-06-09
 categories: [dsa, java]
 tags: [dsa, java, programming, tutorial]
+pin: true
 comments: true
 ---
 
