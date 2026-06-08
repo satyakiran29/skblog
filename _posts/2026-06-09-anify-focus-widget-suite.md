@@ -3,6 +3,8 @@ title: "Anify — Focus & Widget Suite"
 date: 2026-06-09
 categories: [projects, apps]
 tags: [app-development, android, personalization, portfolio]
+image:
+  path: /assets/img/anify.png
 comments: true
 ---
 
