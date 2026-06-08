@@ -1,5 +1,5 @@
 ---
-title: "Anify — Aesthetic Native Android Customization (No KWGT Required)"
+title: "Anify — Focus & Widget Suite"
 date: 2026-06-09
 categories: [projects, apps]
 tags: [app-development, android, personalization, portfolio]
@@ -10,7 +10,7 @@ Personalizing your Android home screen has always been one of the platform's gre
 
 I wanted to change that.
 
-That is why I built **Anify**—an all-in-one personalization app designed to give you a gorgeous, premium home screen customization experience natively, without any setup complexity.
+That is why I built **Anify - Focus & Widget Suite**—an all-in-one personalization app designed to give you a gorgeous, premium home screen customization experience natively, without any setup complexity.
 
 In this post, I will walk you through the core features of **Anify**, the motivation behind building it, and a brief look at the tech stack powering the app.
 
@@ -18,7 +18,7 @@ In this post, I will walk you through the core features of **Anify**, the motiva
 
 ## 📱 What is Anify?
 
-**Anify** is a native Android application designed to make customization effortless. Instead of forcing users to configure engines and import widget packs, Anify offers a curated, ready-to-use library of widgets, wallpapers, and ringtones directly inside a single, fast application.
+**Anify - Focus & Widget Suite** is a native Android application designed to make customization effortless. Instead of forcing users to configure engines and import widget packs, Anify offers a curated, ready-to-use library of widgets, wallpapers, and ringtones directly inside a single, fast application.
 
 You can visit the official website or download it from the Play Store:
 👉 **Website:** [anify.psatyakiran.in](https://anify.psatyakiran.in/)
